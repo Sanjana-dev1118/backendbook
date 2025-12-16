@@ -12,6 +12,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+const adminRoutes = require("./routes/adminRoutes");
+app.use("/api/admin", adminRoutes);
+
+
 // routes
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
